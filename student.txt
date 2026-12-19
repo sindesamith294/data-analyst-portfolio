@@ -1,0 +1,4 @@
+student.txt
+student name:samith
+course:data analytics
+learnign:"git and  github"
